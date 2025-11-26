@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shrek Juices — Freshness in Every Sip</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- AOS -->
+ <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container container-narrow">
+      <a class="navbar-brand" href="index.html"><span>Shrek</span> Juices</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu"><span
+          class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="About.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Products & Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="franchising.html">Franchising</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- header-->
+  <section class="container header">
+    <div class="row w-100 align-items-center" data-aos="fade-right">
+      <div class="col-lg-6 header-left">
+        <h1>Get Fresh <span class="highlight">Juiceables</span><br> Everyday</h1>
+        <p>Starting at $360 per month, get those benefits and more. Pure, natural fruit juices made fresh — feel the
+          burst of flavor in every sip.</p>
+        <a href="./product.html" class="btn btn-cta">view menu</a>
+      </div>
+
+
+      <div class="col-lg-6 hero-right" data-aos="fade-left">
+        <div class="splash" aria-hidden="true"></div>
+        <img src="./images/download (5).png" alt="Natural Juice Bottle" class="bottle-wrap img-fluid">
+      </div>
+    </div>
+  </section>
+
+  <!-- POPULAR PRODUCTS -->
+  <section class="py-5">
+    <div class="container container-narrow" data-aos="fade-up">
+      <h3 class="section-title">Popular Products</h3>
+      <p class="section-sub">Customer favorites — quick to order.</p>
+
+      <div class="menu-grid mt-4">
+
+        <!-- Card 1 -->
+        <div class="menu-card">
+          <div class="menu-order-icon" onclick="openOrder('chocolate shak','250')">🛒</div>
+          <div class="img-wrap"><img src="./images/chocolate shakes/chocolate shak.jpg"></div>
+          <div class="menu-body">
+            <div class="menu-left">
+              <h5>chocolate shak</h5>
+            </div>
+            <div class="menu-right">
+              <div class="menu-price">Rs 250</div>
+              <div class="menu-actions"><button onclick="openOrder('chocolate shak','250')">Order</button></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="menu-card">
+          <div class="menu-order-icon" onclick="openOrder('Mango Delight Juice','290')">🛒</div>
+          <div class="img-wrap"><img src="./images/fruit juices/Mango Delight Juice.avif"></div>
+          <div class="menu-body">
+            <div class="menu-left">
+              <h5>Mango Delight Juice</h5>
+            </div>
+            <div class="menu-right">
+              <div class="menu-price">Rs 290</div>
+              <div class="menu-actions"><button onclick="openOrder('Mango Delight Juice','290')">Order</button></div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="menu-card">
+          <div class="menu-order-icon" onclick="openOrder('Citrus Splash','280')">🛒</div>
+          <div class="img-wrap"><img src="./images/Mocktail/Citrus Splash.webp"></div>
+          <div class="menu-body">
+            <div class="menu-left">
+              <h5>Citrus Splash</h5>
+            </div>
+            <div class="menu-right">
+              <div class="menu-price">Rs 280</div>
+              <div class="menu-actions"><button onclick="openOrder('Citrus Splash','280')">Order</button></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="menu-card">
+          <div class="menu-order-icon" onclick="openOrder('Blueberry Boost','250')">🛒</div>
+          <div class="img-wrap"><img src="./images/Protein Shake/Blueberry Boost Shake.jpg"></div>
+          <div class="menu-body">
+            <div class="menu-left">
+              <h5>Blueberry Boost</h5>
+            </div>
+            <div class="menu-right">
+              <div class="menu-price">Rs 250</div>
+              <div class="menu-actions"><button onclick="openOrder('Blueberry Boost','250')">Order</button></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="menu-card">
+          <div class="menu-order-icon" onclick="openOrder('Peach Oat Smoothie','340')">🛒</div>
+          <div class="img-wrap"><img src="./images/smoothes/Peach Oat Smoothie.jpg"></div>
+          <div class="menu-body">
+            <div class="menu-left">
+              <h5>Peach Oat Smoothie</h5>
+            </div>
+            <div class="menu-right">
+              <div class="menu-price">Rs 340</div>
+              <div class="menu-actions"><button onclick="openOrder('Peach Oat Smoothie','340')">Order</button></div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="menu-card">
+          <div class="menu-order-icon" onclick="openOrder('Carrot–Orange Fusion','340')">🛒</div>
+          <div class="img-wrap"><img src="./images/vegetable-juices/Carrot–Orange Fusion.jpg"></div>
+          <div class="menu-body">
+            <div class="menu-left">
+              <h5>Carrot–Orange Fusion</h5>
+            </div>
+            <div class="menu-right">
+              <div class="menu-price">Rs 340</div>
+              <div class="menu-actions"><button onclick="openOrder('Carrot–Orange Fusion','340')">Order</button></div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 7 -->
+        <div class="menu-card">
+          <div class="menu-order-icon" onclick="openOrder('Warm Red Grape','340')">🛒</div>
+          <div class="img-wrap"><img src="./images/Winter Menu/Warm Red Grape.webp"></div>
+          <div class="menu-body">
+            <div class="menu-left">
+              <h5>Warm Red Grape</h5>
+            </div>
+            <div class="menu-right">
+              <div class="menu-price">Rs 340</div>
+              <div class="menu-actions"><button onclick="openOrder('Warm Red Grape','340')">Order</button></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-4">
+        <a href="product.html" class="btn btn-outline-success">View Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+  <!-- HEALTH TIPS -->
+  <section class="py-5 bg-white">
+    <div class="container container-narrow" data-aos="fade-up">
+      <h3 class="section-title">Healthy Juice Tips</h3>
+      <p class="section-sub">Small changes, big benefits — quick tips from our nutrition experts.</p>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="60">
+          <div class="tip-card p-4 text-center">
+            <div class="mb-3"><i class="fa fa-lemon fa-2x" style="color:var(--orange)"></i></div>
+            <h5>Boost Immunity</h5>
+            <p class="small-muted">Citrus blends for daily Vitamin C intake.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="120">
+          <div class="tip-card p-4 text-center">
+            <div class="mb-3"><i class="fa fa-water fa-2x" style="color:var(--green)"></i></div>
+            <h5>Stay Hydrated</h5>
+            <p class="small-muted">Watermelon & cucumber blends keep you refreshed.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="180">
+          <div class="tip-card p-4 text-center">
+            <div class="mb-3"><i class="fa fa-leaf fa-2x" style="color:#2b8a57"></i></div>
+            <h5>Natural Detox</h5>
+            <p class="small-muted">Green juices gently cleanse and energize.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  
+
+  <footer class="site-footer">
+    <div class="container container-narrow">
+      <div class="row g-4">
+        <!-- Company Info -->
+        <div class="col-md-4">
+          <h5>Shrek Juices</h5>
+          <p>Fresh, healthy, and delicious juices made with love. Visit our stores or order online.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About Us</a></li>
+            <li><a href="product.html">Products & Menu</a></li>
+            <li><a href="franchising.html">Franchising</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-4">
+          <h5>Contact Us</h5>
+          <p><i class="fa fa-map-marker-alt me-2"></i>Street 12, Gulberg, Lahore</p>
+          <p><i class="fa fa-phone me-2"></i>+92 300 1234567</p>
+          <p><i class="fa fa-envelope me-2"></i>hello@shrekjuices.example</p>
+        </div>
+      </div>
+
+      <!-- Bottom copyright -->
+      <div class="bottom-text mt-4">
+        © <span id="yearFooter"></span> Shrek Juices. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ORDER MODAL -->
+  <div class="modal fade" id="orderModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <form id="orderForm">
+          <div class="modal-header">
+            <h5 class="modal-title">Place Order</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <div class="d-flex gap-3 align-items-center mb-3">
+              <img id="orderImg" src="" alt="product"
+                style="width:86px;height:86px;border-radius:10px;object-fit:cover">
+              <div>
+                <h6 id="orderTitle" class="mb-1">Product Name</h6>
+                <div id="orderPrice" class="small-muted">Rs. 0</div>
+              </div>
+            </div>
+
+            <div class="mb-2"><input id="custName" required class="form-control" placeholder="Your Name"></div>
+            <div class="mb-2"><input id="custPhone" required class="form-control" placeholder="Phone"></div>
+            <div class="mb-2"><input id="custQty" type="number" min="1" value="1" class="form-control"
+                placeholder="Quantity"></div>
+            <div class="mb-2"><textarea id="custNotes" class="form-control" rows="2"
+                placeholder="Notes (optional)"></textarea></div>
+          </div>
+
+          <div class="modal-footer">
+            <button class="btn btn-main" type="submit">Place Order</button>
+            <button class="btn btn-outline" type="button" data-bs-dismiss="modal">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    $(document).ready(function () {
+
+      // AOS
+      AOS.init({ duration: 700, once: true });
+
+      // Footer year
+      $('#yearFooter').text(new Date().getFullYear());
+
+      // Navbar shrink
+      function checkNav() {
+        if ($(window).scrollTop() > 70) {
+          $('.navbar').addClass('shrink');
+        } else {
+          $('.navbar').removeClass('shrink');
+        }
+      }
+      checkNav();
+      $(window).on('scroll', checkNav);
+
+
+      /* OPEN ORDER MODAL (JQUERY VERSION)*/
+
+      window.openOrder = function (name, price) {
+
+        // Set product title + price
+        $('#orderTitle').text(name);
+        $('#orderPrice').text("Rs " + price);
+
+        // Set product image
+        $('.menu-card').each(function () {
+          let title = $(this).find('h5').text().trim();
+          if (title === name) {
+            let imgSrc = $(this).find('img').attr('src');
+            $('#orderImg').attr('src', imgSrc);
+          }
+        });
+
+        // Reset qty
+        $('#custQty').val(0);
+
+        // Open modal
+        $('#orderModal').modal('show');
+      };
+
+
+      /* FORM SUBMIT (JQUERY VERSION)*/
+
+      $('#orderForm').on('submit', function (e) {
+        e.preventDefault();
+
+        let customer = $('#custName').val() || "Customer";
+        let product = $('#orderTitle').text();
+
+        $('#orderModal').modal('hide');
+
+        setTimeout(() => {
+          alert(`Thanks ${customer}! Your order for "${product}" has been received.`);
+        }, 200);
+
+        this.reset();
+      });
+
+    });
+  </script>
+
+</body>
+
+</html>

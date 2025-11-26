@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Feedback — Shrek Juices</title>
+   <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- AOS -->
+ <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+ <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container container-narrow">
+      <a class="navbar-brand" href="index.html"><span>Shrek</span> Juices</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu"><span
+          class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+           <li class="nav-item"><a class="nav-link" href="About.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Products & Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="franchising.html">Franchising</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+         
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <main class="pt-5">
+    <div class="hero-wrapper">
+    <section class="hero text-center animate__animated animate__fadeIn">
+        <h1 class="animate__animated animate__zoomIn">Feedback</h1>
+       
+    </section>
+</div>
+
+
+        <div class="row g-4 mt-5">
+          <div class="col-md-6" data-aos="fade-right">
+            <form id="feedbackForm">
+              <div class="mb-3"><input class="form-control" placeholder="Your Name" required></div>
+              <div class="mb-3"><input class="form-control" type="email" placeholder="Email" required></div>
+              <div class="mb-3"><select class="form-select">
+                  <option>Product Quality</option>
+                  <option>Delivery</option>
+                  <option>Catering</option>
+                  <option>Franchising</option>
+                  <option>Other</option>
+                </select></div>
+              <div class="mb-3"><textarea class="form-control" rows="5" placeholder="Your feedback"></textarea></div>
+              <button class="btn btn-main">Send Feedback</button>
+            </form>
+          </div>
+
+          <div class="col-md-6" data-aos="fade-left">
+            <h5>Recent Reviews</h5>
+            <div class="list-group mt-3">
+              <div class="list-group-item"><strong>Zain</strong>
+                <div class="small-muted">Loved the Mango Bliss.</div>
+              </div>
+              <div class="list-group-item"><strong>Sara</strong>
+                <div class="small-muted">Timely delivery & fresh taste.</div>
+              </div>
+              <div class="list-group-item"><strong>Office Event</strong>
+                <div class="small-muted">Catering was seamless.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="site-footer">
+  <div class="container container-narrow">
+    <div class="row g-4">
+      <!-- Company Info -->
+      <div class="col-md-4">
+        <h5>Shrek Juices</h5>
+        <p>Fresh, healthy, and delicious juices made with love. Visit our stores or order online.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="About.html">About Us</a></li>
+          <li><a href="product.html">Products & Menu</a></li>
+          <li><a href="franchising.html">Franchising</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-4">
+        <h5>Contact Us</h5>
+        <p><i class="fa fa-map-marker-alt me-2"></i>Street 12, Gulberg, Lahore</p>
+        <p><i class="fa fa-phone me-2"></i>+92 300 1234567</p>
+        <p><i class="fa fa-envelope me-2"></i>hello@shrekjuices.example</p>
+      </div>
+    </div>
+
+    <!-- Bottom copyright -->
+    <div class="bottom-text mt-4">
+      © <span id="yearFooter"></span> Shrek Juices. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 700, once: true });
+  </script>
+  <script>
+    document.getElementById("feedbackForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Thank you! We will contact you soon.");
+});
+  </script>
+</body>
+
+</html>
